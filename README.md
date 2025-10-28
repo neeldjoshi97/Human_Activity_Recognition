@@ -116,7 +116,7 @@ As depicted in Fig. 6, the signals (variables) coded dark red in the correlation
 ---
 
 ## 📚 Reports
-Click on [Fellowship Final Presentation](docs/Final_Presentation.pdf)
+Click on [Fellowship Final Presentation](Final_Presentation.pdf)
 
 ## 📬 Contact
 For questions or inquiries:
